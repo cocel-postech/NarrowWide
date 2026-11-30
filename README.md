@@ -222,12 +222,16 @@ For benchmark results on other datasets, see the [GenZ-LIO paper](https://arxiv.
 If you use this dataset, please cite our [paper](https://arxiv.org/abs/2603.16273).
 
 ```bibtex
-@article{lee2026genzlio,
-  title   = {{GenZ-LIO}: Generalizable {LiDAR}-Inertial Odometry Beyond Confined--Open Boundaries},
-  author  = {Lee, Daehan and Lim, Hyungtae and Kim, Seongjun and Rho, Soonbin and Lee, Changhyeon and
-             Park, Sanghyun and Hong, Junwoo and Choi, Eunseon and Jo, Hyunyoung and Han, Soohee},
-  journal = {arXiv preprint arXiv:2603.16273},
-  year    = {2026}
+@ARTICLE{lee2026genzlio,
+  author={Lee, Daehan and Lim, Hyungtae and Kim, Seongjun and Rho, Soonbin and Lee, Changhyeon and Park, Sanghyun and Hong, Junwoo and Choi, Eunseon and Jo, Hyunyoung and Han, Soohee},
+  journal={IEEE Transactions on Field Robotics}, 
+  title={{GenZ-LIO: Generalizable LiDAR-Inertial Odometry Beyond Confined–Open Boundaries}}, 
+  year={2026},
+  volume={3},
+  number={},
+  pages={1110-1139},
+  keywords={Laser radar;Sequences;Sequential analysis;Measurement;Odometry;Tracking;Planing;Gain;Distance measurement;Robots;Light detection and ranging (LiDAR)-inertial odometry (LIO);localization;mapping},
+  doi={10.1109/TFR.2026.3742678}
 }
 ```
 
